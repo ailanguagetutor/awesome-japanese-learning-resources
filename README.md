@@ -33,6 +33,10 @@ A curated list of excellent resources for learning Japanese, covering grammar, v
 - [Bibooks](https://bibooks.org/languages/japanese)
   - Free bilingual read-along audiobooks with sentence-by-sentence parallel text and word-highlighted audio.
 
+- [GoMe Nihongo](https://gomenihongo.com/en/)
+  - 🗺️ Free, no-sign-in browser [Kanji Atlas](https://gomenihongo.com/en/dictionary/kanji-map/) mapping 214 Kangxi radicals to 2,300+ kanji with component breakdowns, plus an animated [Kana stroke-order chart](https://gomenihongo.com/en/kana/) and a [60s JLPT Kanji Reading Challenge](https://gomenihongo.com/en/practice-tests/speed-challenge/).
+  - 📱 Companion iOS and Android app with JLPT N5–N1 SRS lessons, reading, and listening (free to download with optional in-app purchases).
+
 ## 🎧 Immersion
 
 - [Cure Dolly's Japanese From Scratch](https://www.youtube.com/@organicjapanesewithcuredol49)
