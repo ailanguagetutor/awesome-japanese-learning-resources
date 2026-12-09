@@ -32,6 +32,9 @@ A curated list of excellent resources for learning Japanese, covering grammar, v
   - 📖 Graded reading material with audio and vocab support.
 - [Bibooks](https://bibooks.org/languages/japanese)
   - Free bilingual read-along audiobooks with sentence-by-sentence parallel text and word-highlighted audio.
+- [Yomigoyomi](https://ixiehao.github.io/Yomigoyomi/)
+  - 📖 Free, open-source macOS reader with optional furigana, sentence-by-sentence shadowing, and a vocabulary notebook that keeps words with their source sentences.
+  - 🎵 Tracks daily reading and has a separate section for practicing traditional Japanese songs.
 
 ## 🎧 Immersion
 
