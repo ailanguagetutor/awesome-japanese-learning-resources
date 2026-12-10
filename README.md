@@ -35,8 +35,6 @@ A curated list of excellent resources for learning Japanese, covering grammar, v
 - [Library of Alexandria](https://libraryofalexandria.com/pages/learn-japanese)
   - 📖 Classic books to read and listen to in Japanese, graded by level, with a free preview of every book and a free trial.
 
-
-
 ## 🎧 Immersion
 
 - [Cure Dolly's Japanese From Scratch](https://www.youtube.com/@organicjapanesewithcuredol49)
