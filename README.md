@@ -32,6 +32,8 @@ A curated list of excellent resources for learning Japanese, covering grammar, v
   - 📖 Graded reading material with audio and vocab support.
 - [Bibooks](https://bibooks.org/languages/japanese)
   - Free bilingual read-along audiobooks with sentence-by-sentence parallel text and word-highlighted audio.
+- [Library of Alexandria](https://libraryofalexandria.com/pages/learn-japanese)
+  - 📖 Classic books to read and listen to in Japanese, graded by level, with a free preview of every book and a free trial.
 
 ## 🎧 Immersion
 
