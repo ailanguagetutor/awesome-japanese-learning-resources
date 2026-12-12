@@ -46,6 +46,8 @@ A curated list of excellent resources for learning Japanese, covering grammar, v
 
 - [Jisho.org](https://jisho.org/)
   - 🔍 Powerful Japanese-English dictionary with handwriting recognition.
+- [KanaOrbit](https://kanaorbit.com/)
+  - あ Hiragana and katakana gojūon chart with native audio. Practice accepts Hepburn and Kunrei-shiki. No account; progress stays in the browser.
 - [Popup Japanese Dictionary](https://www.popupjapanesedictionary.com)
   - 💬 Popup Japanese Dictionary app for convenient word lookups on Windows and on Android
 - [YuzuLingo](https://www.yuzulingo.com/)
