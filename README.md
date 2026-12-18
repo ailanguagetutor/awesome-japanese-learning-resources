@@ -32,6 +32,9 @@ A curated list of excellent resources for learning Japanese, covering grammar, v
   - 📖 Graded reading material with audio and vocab support.
 - [Bibooks](https://bibooks.org/languages/japanese)
   - Free bilingual read-along audiobooks with sentence-by-sentence parallel text and word-highlighted audio.
+- [Japanese Tea Label Quiz](https://www.prefecturestea.com/japanese-tea-label-quiz)
+  - 🍵 Free daily 5-tin kanji reading challenge using real Japanese tea packaging terms (prefectures, cultivars, harvest flushes, steaming levels, and Reiwa era dates), with no account needed.
+  - 📖 Paired with an 85-term [Japanese Tea Label Decoder](https://www.prefecturestea.com/japanese-tea-label-decoder) and an open-source 91-card [Anki deck](https://github.com/carrabre/japanese-tea-kanji-anki).
 
 ## 🎧 Immersion
 
