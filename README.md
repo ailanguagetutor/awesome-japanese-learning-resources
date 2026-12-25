@@ -23,6 +23,8 @@ A curated list of excellent resources for learning Japanese, covering grammar, v
   - 📝 Free JLPT N5–N1 grammar guides with 10,000+ practice questions, a conjugation trainer and a level-check test.
 - [Easy Japanese Anki sample deck](https://duct-tape2.github.io/examples/japanese-anki-sample-deck/)
   - 🗂️ Free JLPT N5/N4 sample cards for anime and J-pop learners, with optional extended Anki lessons.
+- [Lingo Arena](https://lingo-arena.com)
+  - 🎯 Japanese learning app (JLPT N5–N1, also supports English and French) with level-matched vocabulary and grammar practice, explanations for every question, listening, speaking, reading, and writing exercises, and real-time AI conversation with corrections.
 
 ## 🔤 Kanji and Reading
 
