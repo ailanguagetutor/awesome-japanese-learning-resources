@@ -53,6 +53,8 @@ A curated list of excellent resources for learning Japanese, covering grammar, v
 
 - [MangaTranslate](https://www.mangatranslate.com/)
   - 🖼️ Web-based OCR and translation for Japanese manga pages, with batch image/PDF uploads and an online editor. Limited daily free credits and paid plans; review automatic translations against the original.
+- [KanaPanel](https://kanapanel.com/)
+  - 🔎 Open-source manga reader made for low vision: one panel at a time, with the dialogue below in large, word-spaced kana, tap-to-look-up words and Anki export. Bring your own PDF or images; AI reads and translates the text and can be wrong. Google sign-in, ages 18 and over. Reading and one AI conversion are free, then your own Gemini key or a paid pack.
 
 ---
 
